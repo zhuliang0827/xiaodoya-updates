@@ -1,10 +1,10 @@
 {
-  "version": "3.0.2",
-  "publishedAt": "2026-12-29T02:51:03.766Z",
-  "note": "热更新通道验证版（与首版签名安装包同功能）",
+  "version": "3.0.3",
+  "publishedAt": "2026-12-29T03:42:03.874Z",
+  "note": "新增：备份导出/导入、家长验证、数据版本迁移与自动测试",
   "files": {
     "version.js": {
-      "sha256": "df9c1bb3e12d05990516514debef38acfd742bce7b49f43af784557603da60e5",
+      "sha256": "2966609ff79b2f93bd022321cb39a28a08065782f88243718d35ffe7fd59049c",
       "size": 55
     },
     "data/curriculum/meta.js": {
@@ -20,8 +20,8 @@
       "size": 2227552
     },
     "core.js": {
-      "sha256": "f0629cb53109ad39e620013d44f6de9a68dd96fd1120fac0926090378e1bdb74",
-      "size": 30067
+      "sha256": "fa8f1e165f35b0b72d714789fbf15090f1920702ead8c66a3a0ff64a92137de4",
+      "size": 35768
     },
     "pages/onboarding.js": {
       "sha256": "40de7ede29534b5b8a92bc0d121e585afe264e6da3cd3760c61a3fd79bc01687",
@@ -52,8 +52,8 @@
       "size": 6053
     },
     "pages/about.js": {
-      "sha256": "cf20eab8a606fedc9c9a78ebe627f8fb28dfe7fab65dc3b3df29ebf6abbdcafa",
-      "size": 6349
+      "sha256": "8d30da22164f1759ca8a73477be8d6a01e0abe490fdfb2b6183088e9b85b3505",
+      "size": 12634
     },
     "updater.js": {
       "sha256": "94e9afb05ffd9903bd52fa5c0f9929eec7397968a636b2cb9227257068963984",
