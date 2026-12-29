@@ -1,0 +1,91 @@
+/* V3 · 知识点学习页 */
+(function () {
+  'use strict';
+  window.Pages = window.Pages || {};
+
+  window.Pages.topic = {
+    render: function (ctx) {
+      var id = ctx.params.id;
+      var t = id ? XDY.data.topic(id) : null;
+      if (!t) {
+        return XDY.subHeader('知识点') +
+          "<div class='card empty-state col'><div class='t-display t-26'>找不到这个知识点</div>" +
+          "<div class='t-meta'>可能是数据版本不一致，返回教材目录重新选一个吧。</div></div>";
+      }
+      var subj = XDY.data.subject(t.subject);
+      var vol = XDY.data.volume(t.volumeId);
+      var unit = null;
+      if (vol) vol.units.forEach(function (u) { if (u.id === t.unitId) unit = u; });
+      var st = XDY.topicStatus(ctx.state, id);
+      var qs = XDY.data.questions(id);
+
+      var h = XDY.subHeader((subj ? subj.name : '') + ' · 知识点');
+      h += "<div class='t-muted crumb'>" + (vol ? vol.title : '') + (unit ? ' · ' + XDY.esc(unit.title) : '') + '</div>';
+      h += "<div class='t-display t-26'>" + XDY.esc(t.name) + '</div>';
+      h += "<div class='chips-row'>" +
+        "<span class='badge'>" + XDY.labels.typeOf(t.type) + '</span>' +
+        (t.domain ? "<span class='badge'>" + XDY.esc(t.domain) + '</span>' : '') +
+        "<span class='badge " + (st === 'm' ? 'done' : st === 'l' ? 'soon' : '') + "'>" + XDY.labels.statusOf(st) + '</span>' +
+        '</div>';
+
+      /* 掌握标准 */
+      h += "<section class='card info-card col'>" +
+        "<div class='row' style='gap:6px'><span class='t-title'>学会这个，我能……</span></div>";
+      (t.mastery || []).forEach(function (m) {
+        h += "<div class='check-item'><span class='check-ico'>" + XDY.svg.check + '</span><span class="t-body">' + XDY.esc(m) + '</span></div>';
+      });
+      if (!t.mastery || !t.mastery.length) h += "<div class='t-meta'>这个知识点没有列出掌握标准。</div>";
+      h += '</section>';
+
+      /* 讲解 */
+      h += "<section class='card info-card col'>" +
+        "<div class='t-title'>一句话讲解</div>" +
+        "<div class='t-body'>" + XDY.esc(t.description || '暂无讲解。') + '</div>' +
+        (t.diagnostic && t.diagnostic.q ? "<div class='diag-box'><div class='t-muted'>先想一想</div><div class='t-body' style='font-weight:600'>" + XDY.esc(t.diagnostic.q) + '</div></div>' : '') +
+        '</section>';
+
+      /* 先修 */
+      if (t.prereq && t.prereq.length) {
+        var shown = 0;
+        var rows = '';
+        t.prereq.forEach(function (p) {
+          if (shown >= 3) return;
+          var pt = XDY.data.topic(p.id);
+          if (!pt) return;
+          shown++;
+          rows += "<button class='prereq-row' data-prereq='" + pt.id + "'>" +
+            "<span class='col grow' style='text-align:left;gap:2px'><span class='t-body' style='font-weight:700'>" + XDY.esc(pt.name) + '</span>' +
+            "<span class='t-muted'>" + XDY.esc(pt.chapter) + '</span></span>' +
+            "<span class='t-meta'>" + (p.s === 'hard' ? '先修' : '相关') + ' →</span></button>';
+        });
+        if (rows) h += "<section class='card info-card col'><div class='t-title'>觉得难？可以先看看这些</div>" + rows + '</section>';
+      }
+
+      /* CTA */
+      h += "<div class='bottom-cta'>";
+      if (qs.length) {
+        h += "<button class='cta' id='start-practice'><span class='t-display'>" + (st === 'm' ? '再练一次' : '开始练习') + ' · ' + Math.min(3, qs.length) + ' 题</span></button>';
+      } else {
+        h += "<div class='card empty-state' style='padding:16px'><div class='t-meta'>这个知识点暂无题目，先看看讲解吧。</div></div>";
+      }
+      h += "<div class='t-muted' style='text-align:center;margin-top:8px'>做对 2 次，这个知识点就算「已掌握」</div></div>";
+
+      return h;
+    },
+
+    bind: function (root, ctx) {
+      var id = ctx.params.id;
+      var start = root.querySelector('#start-practice');
+      if (start) start.addEventListener('click', function () {
+        XDY.view.practiceInit = { mode: 'learn', topicId: id };
+        XDY.log('practice_start', { topicId: id, mode: 'learn' });
+        XDY.go('practice', id);
+      });
+      root.querySelectorAll('[data-prereq]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          XDY.go('topic', btn.getAttribute('data-prereq'));
+        });
+      });
+    }
+  };
+})();
