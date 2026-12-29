@@ -1,10 +1,10 @@
 {
-  "version": "3.0.4",
-  "publishedAt": "2026-12-29T03:45:04.192Z",
-  "note": "修复镜像缓存旧清单导致的更新延迟（并行取最高版本 + 跨镜像下载回退）",
+  "version": "3.0.5",
+  "publishedAt": "2026-12-29T11:59:55.413Z",
+  "note": "每知识点 4 题全出：同难度随机、难度递进、包含挑战题",
   "files": {
     "version.js": {
-      "sha256": "14d96fa6d16d820214d394ced9345a242fdeb8dfe2eb225204836b8e88973b3c",
+      "sha256": "7030de7feaeb0ca0dcc23b97ce75d4a7ae984cf08e83ae6ede328d4f3903e6e8",
       "size": 55
     },
     "data/curriculum/meta.js": {
@@ -20,24 +20,24 @@
       "size": 2227552
     },
     "core.js": {
-      "sha256": "fa8f1e165f35b0b72d714789fbf15090f1920702ead8c66a3a0ff64a92137de4",
-      "size": 35768
+      "sha256": "915146d81f6dc3894dd5cf1569a424eeda9b874fef610317f9d4a5e7b03df6fe",
+      "size": 36228
     },
     "pages/onboarding.js": {
       "sha256": "40de7ede29534b5b8a92bc0d121e585afe264e6da3cd3760c61a3fd79bc01687",
       "size": 5305
     },
     "pages/today.js": {
-      "sha256": "1f26da19538f4df80f3abc04711f487564708755f26f370aae54aaabd40ad6a9",
-      "size": 5576
+      "sha256": "d2822584fb65c9d3be01d12b24ab9ab02f008c4417bbf7559ba54ae20ac57da9",
+      "size": 5670
     },
     "pages/textbook.js": {
       "sha256": "4d47d8b3a14b8499ed1450a9221989c679355db17edb7bf7d8eb0781d20145ce",
       "size": 6430
     },
     "pages/topic.js": {
-      "sha256": "5a4d6838272772b6daf0f14f007cacec8a049d261a5ae12ba3bc9a096a3743cd",
-      "size": 4415
+      "sha256": "d9741ef47fe7afb9db0bfe8ab4eb4ea72cf8845110415d2c51eaacc47d67c583",
+      "size": 4402
     },
     "pages/practice.js": {
       "sha256": "dcfd4de2906543e997bcf441cea101e0fb9207209af570428d8ea4e419879526",
