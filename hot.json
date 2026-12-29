@@ -1,0 +1,67 @@
+{
+  "version": "3.0.2",
+  "publishedAt": "2026-12-29T02:51:03.766Z",
+  "note": "热更新通道验证版（与首版签名安装包同功能）",
+  "files": {
+    "version.js": {
+      "sha256": "df9c1bb3e12d05990516514debef38acfd742bce7b49f43af784557603da60e5",
+      "size": 55
+    },
+    "data/curriculum/meta.js": {
+      "sha256": "e9589047670002b5cf04d5d8cfbf12fb82ef23cb5ecfc293ac1f73cdeebe0945",
+      "size": 57526
+    },
+    "data/curriculum/topics.js": {
+      "sha256": "b2a561dc8f4248d77a14a72112055efd48c985832f99d0990d280cb7a3a27e4e",
+      "size": 649069
+    },
+    "data/curriculum/questions.js": {
+      "sha256": "4de4f2af30d1343fa7c694e5d1e429a316467a880278eddfd44be8b927376561",
+      "size": 2227552
+    },
+    "core.js": {
+      "sha256": "f0629cb53109ad39e620013d44f6de9a68dd96fd1120fac0926090378e1bdb74",
+      "size": 30067
+    },
+    "pages/onboarding.js": {
+      "sha256": "40de7ede29534b5b8a92bc0d121e585afe264e6da3cd3760c61a3fd79bc01687",
+      "size": 5305
+    },
+    "pages/today.js": {
+      "sha256": "1f26da19538f4df80f3abc04711f487564708755f26f370aae54aaabd40ad6a9",
+      "size": 5576
+    },
+    "pages/textbook.js": {
+      "sha256": "4d47d8b3a14b8499ed1450a9221989c679355db17edb7bf7d8eb0781d20145ce",
+      "size": 6430
+    },
+    "pages/topic.js": {
+      "sha256": "5a4d6838272772b6daf0f14f007cacec8a049d261a5ae12ba3bc9a096a3743cd",
+      "size": 4415
+    },
+    "pages/practice.js": {
+      "sha256": "dcfd4de2906543e997bcf441cea101e0fb9207209af570428d8ea4e419879526",
+      "size": 12101
+    },
+    "pages/wrong.js": {
+      "sha256": "b84da80f5bea4edb7a366a081995924363efc708210c3c2601f9294e42144784",
+      "size": 4297
+    },
+    "pages/report.js": {
+      "sha256": "91f0208d31ba3a403c2f8ab1cd9f0d6c48b2c09129d2f0e0ebf474a52a7b96a5",
+      "size": 6053
+    },
+    "pages/about.js": {
+      "sha256": "cf20eab8a606fedc9c9a78ebe627f8fb28dfe7fab65dc3b3df29ebf6abbdcafa",
+      "size": 6349
+    },
+    "updater.js": {
+      "sha256": "94e9afb05ffd9903bd52fa5c0f9929eec7397968a636b2cb9227257068963984",
+      "size": 5635
+    },
+    "app.js": {
+      "sha256": "fa0e7be2c02203188fe6e92f3a5fa5db4ca5811356be6dcf09d133e4ac906a4b",
+      "size": 2686
+    }
+  }
+}
