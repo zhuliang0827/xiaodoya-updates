@@ -1,10 +1,10 @@
 {
-  "version": "3.0.5",
-  "publishedAt": "2026-12-29T11:59:55.413Z",
-  "note": "每知识点 4 题全出：同难度随机、难度递进、包含挑战题",
+  "version": "3.1.1",
+  "publishedAt": "2026-12-30T02:23:08.319Z",
+  "note": "修复 APK 升级后误报旧版本更新包异常并跳过；热更新按文件 SHA-256 复用，减少重复下载",
   "files": {
     "version.js": {
-      "sha256": "7030de7feaeb0ca0dcc23b97ce75d4a7ae984cf08e83ae6ede328d4f3903e6e8",
+      "sha256": "5f2be1439fd0a2cea00313a13a6fd07d3aac08207f8de1fe7d7b456b87e4fdfd",
       "size": 55
     },
     "data/curriculum/meta.js": {
@@ -19,9 +19,17 @@
       "sha256": "4de4f2af30d1343fa7c694e5d1e429a316467a880278eddfd44be8b927376561",
       "size": 2227552
     },
+    "data/sync/meta.js": {
+      "sha256": "2c8f537d8d74d21cfb844c4cf9cc5730a16e328bda0d6b87c377eae50d4cf753",
+      "size": 185182
+    },
+    "data/sync/lessons.js": {
+      "sha256": "c24adbbce12843776367bca19172f66376abdd6f178bbc5e0629d135f48240ab",
+      "size": 9134844
+    },
     "core.js": {
-      "sha256": "915146d81f6dc3894dd5cf1569a424eeda9b874fef610317f9d4a5e7b03df6fe",
-      "size": 36228
+      "sha256": "ffec85cc51cc94696437a06fbb6f712da6fdc1b371c8f8480673a58a997e8576",
+      "size": 38330
     },
     "pages/onboarding.js": {
       "sha256": "40de7ede29534b5b8a92bc0d121e585afe264e6da3cd3760c61a3fd79bc01687",
@@ -32,36 +40,40 @@
       "size": 5670
     },
     "pages/textbook.js": {
-      "sha256": "4d47d8b3a14b8499ed1450a9221989c679355db17edb7bf7d8eb0781d20145ce",
-      "size": 6430
+      "sha256": "fa21ebda1cb30fc7a9c3e747275603b09500541e1d3dd36a9fbfa7cff12d1559",
+      "size": 8793
     },
     "pages/topic.js": {
       "sha256": "d9741ef47fe7afb9db0bfe8ab4eb4ea72cf8845110415d2c51eaacc47d67c583",
       "size": 4402
     },
     "pages/practice.js": {
-      "sha256": "dcfd4de2906543e997bcf441cea101e0fb9207209af570428d8ea4e419879526",
-      "size": 12101
+      "sha256": "3bfd7f155ee1e0924fe0727619619f834672c83befc9d43541b9b21a9fd9e772",
+      "size": 19968
     },
     "pages/wrong.js": {
-      "sha256": "b84da80f5bea4edb7a366a081995924363efc708210c3c2601f9294e42144784",
-      "size": 4297
+      "sha256": "1519847aff4c3fa365b9ed650ea4e65ac3716cf98bca804eb00895e0cc2c3e17",
+      "size": 4451
     },
     "pages/report.js": {
       "sha256": "91f0208d31ba3a403c2f8ab1cd9f0d6c48b2c09129d2f0e0ebf474a52a7b96a5",
       "size": 6053
     },
     "pages/about.js": {
-      "sha256": "8d30da22164f1759ca8a73477be8d6a01e0abe490fdfb2b6183088e9b85b3505",
-      "size": 12634
+      "sha256": "f1917720cb09fd9af798903afa18f8546119bc12f86bbe19194cdfc13f26c0a1",
+      "size": 13889
+    },
+    "pages/lesson.js": {
+      "sha256": "b84861ab4b6a999f66f10ea2b2647a1d3596108c3568573c541af4d8c6acc98d",
+      "size": 3298
     },
     "updater.js": {
-      "sha256": "16602ab05eb4cfb9be48e136d176f422dda6fe5548a5e1ba82ef4c69a00f95a6",
-      "size": 6665
+      "sha256": "f272f0c7154e9c6dc7773c92fcb663eb4acb8775054b1c243ba7bdb0458e7ebf",
+      "size": 7515
     },
     "app.js": {
-      "sha256": "fa0e7be2c02203188fe6e92f3a5fa5db4ca5811356be6dcf09d133e4ac906a4b",
-      "size": 2686
+      "sha256": "04753172d3941104832f455b8535d65661e84e7907db27d6651a53586a30b7fe",
+      "size": 2696
     }
   }
 }
