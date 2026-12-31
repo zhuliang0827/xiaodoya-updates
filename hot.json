@@ -1,10 +1,10 @@
 {
-  "version": "4.0.8",
-  "publishedAt": "2026-12-31T08:20:39.012Z",
-  "note": "更新进度改为百分比显示",
+  "version": "4.0.9",
+  "publishedAt": "2026-12-31T08:34:04.574Z",
+  "note": "课文预习卡试点：《观潮》重点字、多音字、词语解释、段意与中心思想",
   "files": {
     "version.js": {
-      "sha256": "bb27525e32c98284cb0242e3c4b6207520ec83d693fff936fef7a4405b494cdb",
+      "sha256": "9805e9c5d52c2e4c2695d8bbae8082f0e891c4d4ee9f7921c01bb382f018c086",
       "size": 55
     },
     "data/curriculum/meta.js": {
@@ -20,8 +20,8 @@
       "size": 2227552
     },
     "data/sync/meta.js": {
-      "sha256": "6995d3b78bebbcc4a4826ab460c8c41bf33d34c8ae55fa94333ccc30c869ff2d",
-      "size": 1274699
+      "sha256": "f82ba87e6569389675489155c3494ed9287933608b93fa8a66bea2bf225340de",
+      "size": 1301779
     },
     "extra.js": {
       "sha256": "8ab89ef7e682d543d934d835f0ff08dfa4b0cf44b7ae77428f06a3c3012620e5",
@@ -32,8 +32,8 @@
       "size": 105111
     },
     "core.js": {
-      "sha256": "3c3b083a684ffc63e867a8e2b1f1411a9877d56a4539fe22aa2477c6d5a4d55c",
-      "size": 65587
+      "sha256": "5f26c298a5371551a01340b66433a1a83e5e95ba4bbcfb010e21ddfe2fda256e",
+      "size": 69388
     },
     "load.js": {
       "sha256": "5b85891200afa53113e61adb86914c94f353a0e639c20f8249811515d24c8b95",
@@ -52,8 +52,8 @@
       "size": 13807
     },
     "pages/topic.js": {
-      "sha256": "c455188271654de9fc78224e06b38454df4103365f1ab9c5634601b1304c46bb",
-      "size": 5839
+      "sha256": "62230b964629bfd9d704be00f27abdbeb39c365247d849d3c65158b5d50d3821",
+      "size": 5951
     },
     "pages/practice.js": {
       "sha256": "7f7744e56908596e82b1744a9920b735762a5d66aaa4b95249f8d0029e818ca0",
@@ -80,8 +80,8 @@
       "size": 14390
     },
     "pages/lesson.js": {
-      "sha256": "1d36981d6d802eb828e8d7c3a8fc9972579e419ae457cf693a6981036a2a295c",
-      "size": 5498
+      "sha256": "f98dd3e529cbe6184d0b1ab6392ccbb6275dc9659d9834c674b2e93e90f4e146",
+      "size": 5610
     },
     "updater.js": {
       "sha256": "84781d65a80f4de857cce02000c0e87e84ca702c2e377e130b6b09acc85a0acb",
@@ -92,8 +92,8 @@
       "size": 3581
     },
     "styles/tokens.css": {
-      "sha256": "4d1ea4d3b8172b0f79c08de90dd3d4e9237617106f2d933af7f3cad4e65ded9b",
-      "size": 28386
+      "sha256": "6387474277de06929183bb557df013e4ebe26f6bae25e7e7db9f15bbf60f5b85",
+      "size": 31282
     },
     "data/sync/vol/chinese-1-1.js": {
       "sha256": "7974ddca58ed58dd0a48b42c5b91235ded49ebfd490c3db68fa46cc057293a93",
@@ -120,8 +120,8 @@
       "size": 624450
     },
     "data/sync/vol/chinese-4-1.js": {
-      "sha256": "dc396a1b80820501191378fb7836f99cda9581aa06aad539ea1495bbbbf61959",
-      "size": 360471
+      "sha256": "29c224c59e66eac7047e2ae9e7823e29f0b15143fc8c6aac3f99625ab194c893",
+      "size": 380781
     },
     "data/sync/vol/chinese-4-2.js": {
       "sha256": "0bd8c292bfb27cf666f0f7452e5f5bda1f85706cbc079167bb1a836cf55b3642",
