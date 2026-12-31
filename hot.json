@@ -1,10 +1,10 @@
 {
-  "version": "4.0.7",
-  "publishedAt": "2026-12-31T07:37:33.173Z",
-  "note": "知识点练习页新增课文原文卡与诊断题解析；旧版册次同步练按题目引用补挂课文原文",
+  "version": "4.0.8",
+  "publishedAt": "2026-12-31T08:20:39.012Z",
+  "note": "更新进度改为百分比显示",
   "files": {
     "version.js": {
-      "sha256": "e8e8cdd0f785e0e88a6cc8b9ce88881b98b2baa5f9f6a8ea31c7410df12bd364",
+      "sha256": "bb27525e32c98284cb0242e3c4b6207520ec83d693fff936fef7a4405b494cdb",
       "size": 55
     },
     "data/curriculum/meta.js": {
@@ -84,8 +84,8 @@
       "size": 5498
     },
     "updater.js": {
-      "sha256": "5e2f3f9472450fb9aec9cba71eda18054c82c4fbf3a0de8a9604818c6278db00",
-      "size": 12631
+      "sha256": "84781d65a80f4de857cce02000c0e87e84ca702c2e377e130b6b09acc85a0acb",
+      "size": 13092
     },
     "app.js": {
       "sha256": "df8b14693c51a595605c47f67f3ef8421841dddea4e2c6ada588a372ded551c8",
