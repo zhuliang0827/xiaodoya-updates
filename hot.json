@@ -1,10 +1,10 @@
 {
-  "version": "4.0.4",
-  "publishedAt": "2026-12-31T04:55:00.201Z",
-  "note": "精简页面文案，横屏双栏，更新进度弹窗与完成提示",
+  "version": "4.0.5",
+  "publishedAt": "2026-12-31T05:14:57.356Z",
+  "note": "家长验证改为密码（19900701）",
   "files": {
     "version.js": {
-      "sha256": "873e628c1e86705359869d9abffb226c5a9c4e3ac2aeca83a52135bd5a0bb502",
+      "sha256": "2951fd22f5b73e52597c2e0bfb5e5835be805af7ff55122c8f0bc2eb4159b17a",
       "size": 55
     },
     "data/curriculum/meta.js": {
@@ -32,8 +32,8 @@
       "size": 105111
     },
     "core.js": {
-      "sha256": "47b5e16b0abb7990ce7fb40fc71d551633923286249190f24fa46e5886773806",
-      "size": 65837
+      "sha256": "3c3b083a684ffc63e867a8e2b1f1411a9877d56a4539fe22aa2477c6d5a4d55c",
+      "size": 65587
     },
     "load.js": {
       "sha256": "5b85891200afa53113e61adb86914c94f353a0e639c20f8249811515d24c8b95",
