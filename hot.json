@@ -1,10 +1,10 @@
 {
-  "version": "4.0.1",
-  "publishedAt": "2026-12-31T02:40:55.911Z",
-  "note": "课外拓展语文/英语扩到各 150 题；样式支持热更新",
+  "version": "4.0.2",
+  "publishedAt": "2026-12-31T03:02:24.696Z",
+  "note": "平板横屏支持（内容与底栏限宽居中）",
   "files": {
     "version.js": {
-      "sha256": "85aa74a2f95ede1d302fadfbcdbdaee92cb16059df6be11151d0311071ef871c",
+      "sha256": "c80de0e9740b6f82c89aa43b3ed428a325774403ef846a20ce35ab6082fa0f18",
       "size": 55
     },
     "data/curriculum/meta.js": {
@@ -92,8 +92,8 @@
       "size": 3581
     },
     "styles/tokens.css": {
-      "sha256": "6902cef6b3e260fc4c2885b43fee96cf80423be3234f64a19ae531d415e8396d",
-      "size": 24197
+      "sha256": "52712347a83af330b427382de0d766302ab66e5533fd4aaed9c3a77def862b30",
+      "size": 24844
     },
     "data/sync/vol/chinese-1-1.js": {
       "sha256": "4217ed63a9a00ba514b703e3a38263a3c0300af163a4ad403e52158af1aaeae7",
