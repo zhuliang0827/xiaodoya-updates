@@ -1,10 +1,10 @@
 {
-  "version": "4.0.3",
-  "publishedAt": "2026-12-31T03:28:24.492Z",
-  "note": "横屏完全可用：取消竖屏锁定遮罩（平板/手机横屏均正常展示）",
+  "version": "4.0.4",
+  "publishedAt": "2026-12-31T04:55:00.201Z",
+  "note": "精简页面文案，横屏双栏，更新进度弹窗与完成提示",
   "files": {
     "version.js": {
-      "sha256": "6fce7abfbc6e2a6ce1f9d5d366dbe6a5661727eb03205f65a87c0371038c30f6",
+      "sha256": "873e628c1e86705359869d9abffb226c5a9c4e3ac2aeca83a52135bd5a0bb502",
       "size": 55
     },
     "data/curriculum/meta.js": {
@@ -32,8 +32,8 @@
       "size": 105111
     },
     "core.js": {
-      "sha256": "b66f5bba2ecdb9d54e0686c15c1e8dabab1ffe0e7151f1e073cb990f00eeca80",
-      "size": 64988
+      "sha256": "47b5e16b0abb7990ce7fb40fc71d551633923286249190f24fa46e5886773806",
+      "size": 65837
     },
     "load.js": {
       "sha256": "5b85891200afa53113e61adb86914c94f353a0e639c20f8249811515d24c8b95",
@@ -44,56 +44,56 @@
       "size": 5305
     },
     "pages/today.js": {
-      "sha256": "f0045fbf7f2ac0c04fe68c58533fa6c64c0bc645c9226ac9be6832337cad72c7",
-      "size": 10566
+      "sha256": "8bfa2939971afc1bbb566205cef1ffefc4fc4ec6f063cb2ddfbeec1ec599023d",
+      "size": 10023
     },
     "pages/textbook.js": {
-      "sha256": "53c8074c21ef952ad61826f037884f5c27a6279644dff979400b0b9d10dccc61",
-      "size": 9815
+      "sha256": "599d9ae59c96f0405cd330265ac6d28087d8b6c96bc0aa4839a9cd544e349305",
+      "size": 13807
     },
     "pages/topic.js": {
-      "sha256": "d9741ef47fe7afb9db0bfe8ab4eb4ea72cf8845110415d2c51eaacc47d67c583",
-      "size": 4402
+      "sha256": "a300fa0a0023f2cf1a7f78916b98394b33908d2fd40caf7e386063b1a0fba37d",
+      "size": 4226
     },
     "pages/practice.js": {
       "sha256": "7f7744e56908596e82b1744a9920b735762a5d66aaa4b95249f8d0029e818ca0",
       "size": 39153
     },
     "pages/wrong.js": {
-      "sha256": "1519847aff4c3fa365b9ed650ea4e65ac3716cf98bca804eb00895e0cc2c3e17",
-      "size": 4451
+      "sha256": "87df35b7b96506396d021f57286994031b304402768a7f61a45eaea745e83e34",
+      "size": 4615
     },
     "pages/report.js": {
-      "sha256": "7ec9f4d101ed5598b53d041b1573604dc83b00f6034e6350bedb3672420b3384",
-      "size": 9489
+      "sha256": "9cb485db49c10b9e20756a122eeda990d7801ab81989d591abb3341c2d5c76e1",
+      "size": 9966
     },
     "pages/exam.js": {
-      "sha256": "b1388268ea48feccf5e1ba30d84e754d8ae76696897b4cf3fc744fdb6bbd49c8",
-      "size": 4898
+      "sha256": "8e0755e337f97186eb9d3ce434eadde9b09797c6cd255f105050389357aa3471",
+      "size": 4526
     },
     "pages/parent.js": {
       "sha256": "50e93f4e4e6ffe5defa5e0b44b6fcd720d6889fc6384021a115e5f0941441bd3",
       "size": 13543
     },
     "pages/about.js": {
-      "sha256": "22b7db96eb198a9bfba5a3dbc6a6ad1b4e859966a4ad5ee868a939106a5656c6",
-      "size": 14493
+      "sha256": "63c668b67580c5e20cf16b6f8622cdf0f08b953c5a9f7cc8ca3176d9a816927e",
+      "size": 14390
     },
     "pages/lesson.js": {
       "sha256": "c546789a962eefeb387afafba470f477e542e6654468c1673bf1f19c6aac55c1",
       "size": 4147
     },
     "updater.js": {
-      "sha256": "f272f0c7154e9c6dc7773c92fcb663eb4acb8775054b1c243ba7bdb0458e7ebf",
-      "size": 7515
+      "sha256": "5e2f3f9472450fb9aec9cba71eda18054c82c4fbf3a0de8a9604818c6278db00",
+      "size": 12631
     },
     "app.js": {
       "sha256": "df8b14693c51a595605c47f67f3ef8421841dddea4e2c6ada588a372ded551c8",
       "size": 3581
     },
     "styles/tokens.css": {
-      "sha256": "0715ec272c0626c0cfc6e4a7cf44e3560847e75f42a26386bed007411863abaa",
-      "size": 24770
+      "sha256": "d82c8b77fe2eb7bcb44899b4bfc39b8ed67fc3599908d01daed2fccb6833a52e",
+      "size": 26805
     },
     "data/sync/vol/chinese-1-1.js": {
       "sha256": "4217ed63a9a00ba514b703e3a38263a3c0300af163a4ad403e52158af1aaeae7",
