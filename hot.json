@@ -1,10 +1,10 @@
 {
-  "version": "4.0.2",
-  "publishedAt": "2026-12-31T03:02:24.696Z",
-  "note": "平板横屏支持（内容与底栏限宽居中）",
+  "version": "4.0.3",
+  "publishedAt": "2026-12-31T03:28:24.492Z",
+  "note": "横屏完全可用：取消竖屏锁定遮罩（平板/手机横屏均正常展示）",
   "files": {
     "version.js": {
-      "sha256": "c80de0e9740b6f82c89aa43b3ed428a325774403ef846a20ce35ab6082fa0f18",
+      "sha256": "6fce7abfbc6e2a6ce1f9d5d366dbe6a5661727eb03205f65a87c0371038c30f6",
       "size": 55
     },
     "data/curriculum/meta.js": {
@@ -92,8 +92,8 @@
       "size": 3581
     },
     "styles/tokens.css": {
-      "sha256": "52712347a83af330b427382de0d766302ab66e5533fd4aaed9c3a77def862b30",
-      "size": 24844
+      "sha256": "0715ec272c0626c0cfc6e4a7cf44e3560847e75f42a26386bed007411863abaa",
+      "size": 24770
     },
     "data/sync/vol/chinese-1-1.js": {
       "sha256": "4217ed63a9a00ba514b703e3a38263a3c0300af163a4ad403e52158af1aaeae7",
