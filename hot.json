@@ -1,10 +1,10 @@
 {
-  "version": "3.1.1",
-  "publishedAt": "2026-12-30T02:23:08.319Z",
-  "note": "修复 APK 升级后误报旧版本更新包异常并跳过；热更新按文件 SHA-256 复用，减少重复下载",
+  "version": "4.0.1",
+  "publishedAt": "2026-12-31T02:40:55.911Z",
+  "note": "课外拓展语文/英语扩到各 150 题；样式支持热更新",
   "files": {
     "version.js": {
-      "sha256": "5f2be1439fd0a2cea00313a13a6fd07d3aac08207f8de1fe7d7b456b87e4fdfd",
+      "sha256": "85aa74a2f95ede1d302fadfbcdbdaee92cb16059df6be11151d0311071ef871c",
       "size": 55
     },
     "data/curriculum/meta.js": {
@@ -23,57 +23,205 @@
       "sha256": "2c8f537d8d74d21cfb844c4cf9cc5730a16e328bda0d6b87c377eae50d4cf753",
       "size": 185182
     },
-    "data/sync/lessons.js": {
-      "sha256": "c24adbbce12843776367bca19172f66376abdd6f178bbc5e0629d135f48240ab",
-      "size": 9134844
+    "extra.js": {
+      "sha256": "8ab89ef7e682d543d934d835f0ff08dfa4b0cf44b7ae77428f06a3c3012620e5",
+      "size": 12645
+    },
+    "data/extra/packs.js": {
+      "sha256": "c62d838ec62123c7ecb631d6ba5c47485d0934387b41df6250aec491c0f5aa07",
+      "size": 105111
     },
     "core.js": {
-      "sha256": "ffec85cc51cc94696437a06fbb6f712da6fdc1b371c8f8480673a58a997e8576",
-      "size": 38330
+      "sha256": "b66f5bba2ecdb9d54e0686c15c1e8dabab1ffe0e7151f1e073cb990f00eeca80",
+      "size": 64988
+    },
+    "load.js": {
+      "sha256": "5b85891200afa53113e61adb86914c94f353a0e639c20f8249811515d24c8b95",
+      "size": 3740
     },
     "pages/onboarding.js": {
       "sha256": "40de7ede29534b5b8a92bc0d121e585afe264e6da3cd3760c61a3fd79bc01687",
       "size": 5305
     },
     "pages/today.js": {
-      "sha256": "d2822584fb65c9d3be01d12b24ab9ab02f008c4417bbf7559ba54ae20ac57da9",
-      "size": 5670
+      "sha256": "f0045fbf7f2ac0c04fe68c58533fa6c64c0bc645c9226ac9be6832337cad72c7",
+      "size": 10566
     },
     "pages/textbook.js": {
-      "sha256": "fa21ebda1cb30fc7a9c3e747275603b09500541e1d3dd36a9fbfa7cff12d1559",
-      "size": 8793
+      "sha256": "53c8074c21ef952ad61826f037884f5c27a6279644dff979400b0b9d10dccc61",
+      "size": 9815
     },
     "pages/topic.js": {
       "sha256": "d9741ef47fe7afb9db0bfe8ab4eb4ea72cf8845110415d2c51eaacc47d67c583",
       "size": 4402
     },
     "pages/practice.js": {
-      "sha256": "3bfd7f155ee1e0924fe0727619619f834672c83befc9d43541b9b21a9fd9e772",
-      "size": 19968
+      "sha256": "7f7744e56908596e82b1744a9920b735762a5d66aaa4b95249f8d0029e818ca0",
+      "size": 39153
     },
     "pages/wrong.js": {
       "sha256": "1519847aff4c3fa365b9ed650ea4e65ac3716cf98bca804eb00895e0cc2c3e17",
       "size": 4451
     },
     "pages/report.js": {
-      "sha256": "91f0208d31ba3a403c2f8ab1cd9f0d6c48b2c09129d2f0e0ebf474a52a7b96a5",
-      "size": 6053
+      "sha256": "7ec9f4d101ed5598b53d041b1573604dc83b00f6034e6350bedb3672420b3384",
+      "size": 9489
+    },
+    "pages/exam.js": {
+      "sha256": "b1388268ea48feccf5e1ba30d84e754d8ae76696897b4cf3fc744fdb6bbd49c8",
+      "size": 4898
+    },
+    "pages/parent.js": {
+      "sha256": "50e93f4e4e6ffe5defa5e0b44b6fcd720d6889fc6384021a115e5f0941441bd3",
+      "size": 13543
     },
     "pages/about.js": {
-      "sha256": "f1917720cb09fd9af798903afa18f8546119bc12f86bbe19194cdfc13f26c0a1",
-      "size": 13889
+      "sha256": "22b7db96eb198a9bfba5a3dbc6a6ad1b4e859966a4ad5ee868a939106a5656c6",
+      "size": 14493
     },
     "pages/lesson.js": {
-      "sha256": "b84861ab4b6a999f66f10ea2b2647a1d3596108c3568573c541af4d8c6acc98d",
-      "size": 3298
+      "sha256": "c546789a962eefeb387afafba470f477e542e6654468c1673bf1f19c6aac55c1",
+      "size": 4147
     },
     "updater.js": {
       "sha256": "f272f0c7154e9c6dc7773c92fcb663eb4acb8775054b1c243ba7bdb0458e7ebf",
       "size": 7515
     },
     "app.js": {
-      "sha256": "04753172d3941104832f455b8535d65661e84e7907db27d6651a53586a30b7fe",
-      "size": 2696
+      "sha256": "df8b14693c51a595605c47f67f3ef8421841dddea4e2c6ada588a372ded551c8",
+      "size": 3581
+    },
+    "styles/tokens.css": {
+      "sha256": "6902cef6b3e260fc4c2885b43fee96cf80423be3234f64a19ae531d415e8396d",
+      "size": 24197
+    },
+    "data/sync/vol/chinese-1-1.js": {
+      "sha256": "4217ed63a9a00ba514b703e3a38263a3c0300af163a4ad403e52158af1aaeae7",
+      "size": 224021
+    },
+    "data/sync/vol/chinese-1-2.js": {
+      "sha256": "7c7c1c9627357540ee271ebf01bbb61024a1b028564e9321fab347cfd0b7792f",
+      "size": 340802
+    },
+    "data/sync/vol/chinese-2-1.js": {
+      "sha256": "bc852703da8dbebd4c9b34f44373a69048beeb6af0fe9634a02a7dd2229c0d15",
+      "size": 181460
+    },
+    "data/sync/vol/chinese-2-2.js": {
+      "sha256": "e4ab138521c05df6b3155b9db94b6aa575e9bf5695732e8160322d25031c0ba1",
+      "size": 451862
+    },
+    "data/sync/vol/chinese-3-1.js": {
+      "sha256": "9c237f04a62e9d20380c2194847b75c998e1de1993e1e386f5e35331e640e70e",
+      "size": 188648
+    },
+    "data/sync/vol/chinese-3-2.js": {
+      "sha256": "3208ade2657d315ac91e5226033f15c5397b1e4f93387b5149e3a199d395f64e",
+      "size": 584584
+    },
+    "data/sync/vol/chinese-4-1.js": {
+      "sha256": "3bc013a76c7c9188515f3a825f73fe60abdbb98c2981f86f78977b4cde9a506c",
+      "size": 333780
+    },
+    "data/sync/vol/chinese-4-2.js": {
+      "sha256": "210fc35a21bff7443583f523aec74f6e4383e090f276d49265bc5375939a4b15",
+      "size": 653339
+    },
+    "data/sync/vol/chinese-5-1.js": {
+      "sha256": "6e75714ccbb95b205bda4f1ada2decf112ed95c982b617673962e640f8838030",
+      "size": 215598
+    },
+    "data/sync/vol/chinese-5-2.js": {
+      "sha256": "33d22ae9541deda3f59c1776034503681c566839a8bd98c4902bbfee32464e17",
+      "size": 506124
+    },
+    "data/sync/vol/chinese-6-1.js": {
+      "sha256": "e1b3de0ea2b4333bdd056994ed726b2a34785f73237674c4d3d61d39f4381e39",
+      "size": 317717
+    },
+    "data/sync/vol/chinese-6-2.js": {
+      "sha256": "b6d87eed270ce23781fc4edb286e9b35101e787039b6e736706a7992e7c6c61e",
+      "size": 263613
+    },
+    "data/sync/vol/english-3-1.js": {
+      "sha256": "6183cfb9a0b4f7c0b277de649412e9539e5f91fc5dd20440f75e9b51b4e26689",
+      "size": 119109
+    },
+    "data/sync/vol/english-3-2.js": {
+      "sha256": "b1f9da59d6a33941f4cc14cda9dd0bc5ec189c6f417a3b74548c9958712e48f1",
+      "size": 210730
+    },
+    "data/sync/vol/english-4-1.js": {
+      "sha256": "63601db9a947c47e9a0d8ef6a2db1368e4e0f29252716ffc4c33361b46b98ccc",
+      "size": 435880
+    },
+    "data/sync/vol/english-4-2.js": {
+      "sha256": "180bd70c88ea917f04d2650f083ccba62c1dabc2225253ad4cbbf2f4454e2553",
+      "size": 302449
+    },
+    "data/sync/vol/english-5-1.js": {
+      "sha256": "169a728e6446e58e165b31e9614c11f54d9b43e78229e97983082eeea037fb25",
+      "size": 209670
+    },
+    "data/sync/vol/english-5-2.js": {
+      "sha256": "bd5c41e15ef9f505003ebdde843b1497ec9c092fce8986bf58b2fac7fcdd4128",
+      "size": 314417
+    },
+    "data/sync/vol/english-6-1.js": {
+      "sha256": "6f53e62d6d4503477424a793cb69d10452acb605faacc1842979b5706e770c6d",
+      "size": 613483
+    },
+    "data/sync/vol/english-6-2.js": {
+      "sha256": "51a360d2539744715c7bd5b382f451e14981c747b882f1c553ddbe3c3c019e36",
+      "size": 475628
+    },
+    "data/sync/vol/math-1-1.js": {
+      "sha256": "d28d18c24f417d3b569292f8e1274ae6eaa271ba6f2fe6d5d3b26fbb6fa0ae0c",
+      "size": 153235
+    },
+    "data/sync/vol/math-1-2.js": {
+      "sha256": "7fd4955e7344555c241b304d543f2df7de3af73044f90541b31216d4da7208af",
+      "size": 157304
+    },
+    "data/sync/vol/math-2-1.js": {
+      "sha256": "becee33fe2d1dfd6bf6ed216d519c3b66ddcb0c3e464146606fe227d5b1bf8cc",
+      "size": 101228
+    },
+    "data/sync/vol/math-2-2.js": {
+      "sha256": "00fac590ae96ef3d11a38a00802544debbf99cf9271a03cd80d83c14e9d1b142",
+      "size": 177836
+    },
+    "data/sync/vol/math-3-1.js": {
+      "sha256": "aa8704d15a87c4022cb4f64916130d4a6ea180ce77dc30f4d92231ee82dc5d87",
+      "size": 138673
+    },
+    "data/sync/vol/math-3-2.js": {
+      "sha256": "b9de4a241ef58d483287dd34b5d0f784110da45abb3d0fc7d7ea119a62bff5f8",
+      "size": 175466
+    },
+    "data/sync/vol/math-4-1.js": {
+      "sha256": "53ee1adf25681fa40090cf6f3bd18f7de0adc78e4cfe95a42d87d8f002af29ea",
+      "size": 188946
+    },
+    "data/sync/vol/math-4-2.js": {
+      "sha256": "cba253c57f8bca9dc77134091dbc3df255248d01c7cf2bf256607be7a106f6c3",
+      "size": 250011
+    },
+    "data/sync/vol/math-5-1.js": {
+      "sha256": "5fcbf5303f02d8d4d3c468bf356be762f0bf42deb4aa4f296eedc4a725493e8b",
+      "size": 252402
+    },
+    "data/sync/vol/math-5-2.js": {
+      "sha256": "0708d7856b5de4d05f5b0b9de4c032c7ad4e8798881d11df6b4428d251cffd19",
+      "size": 230290
+    },
+    "data/sync/vol/math-6-1.js": {
+      "sha256": "b8e889aa0a2630d4802ac5e5b5cd66b55f474a8dff637742bd07ddb07c1221be",
+      "size": 226967
+    },
+    "data/sync/vol/math-6-2.js": {
+      "sha256": "26933e15369dc6e86281e0120f817675633effc76d4b0c4ec4880e9a9ddb5416",
+      "size": 146385
     }
   }
 }
