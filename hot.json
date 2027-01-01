@@ -1,11 +1,11 @@
 {
-  "version": "4.0.9",
-  "publishedAt": "2026-12-31T08:34:04.574Z",
-  "note": "课文预习卡试点：《观潮》重点字、多音字、词语解释、段意与中心思想",
+  "version": "4.0.10",
+  "publishedAt": "2027-01-01T04:23:19.685Z",
+  "note": "开放题库增量：数学应用题 60（GSM8K_zh/MIT）+ 英语阅读理解 12（Quest/CC BY 4.0，含短文与开放题）",
   "files": {
     "version.js": {
-      "sha256": "9805e9c5d52c2e4c2695d8bbae8082f0e891c4d4ee9f7921c01bb382f018c086",
-      "size": 55
+      "sha256": "15bbee20943c7657ba3573b05173d8f7ec50dd5d69e18ee12f256259027e049c",
+      "size": 56
     },
     "data/curriculum/meta.js": {
       "sha256": "e9589047670002b5cf04d5d8cfbf12fb82ef23cb5ecfc293ac1f73cdeebe0945",
@@ -24,12 +24,12 @@
       "size": 1301779
     },
     "extra.js": {
-      "sha256": "8ab89ef7e682d543d934d835f0ff08dfa4b0cf44b7ae77428f06a3c3012620e5",
-      "size": 12645
+      "sha256": "95c0b170a279b6ad6fd36d84299495a0f01ecc2423095c60e4c0a68c2b0f837f",
+      "size": 12903
     },
     "data/extra/packs.js": {
-      "sha256": "c62d838ec62123c7ecb631d6ba5c47485d0934387b41df6250aec491c0f5aa07",
-      "size": 105111
+      "sha256": "2911a6c2502033889fc39ff065c7d57251f6f324070a52d4158ea81602eb5d8a",
+      "size": 151925
     },
     "core.js": {
       "sha256": "5f26c298a5371551a01340b66433a1a83e5e95ba4bbcfb010e21ddfe2fda256e",
@@ -56,8 +56,8 @@
       "size": 5951
     },
     "pages/practice.js": {
-      "sha256": "7f7744e56908596e82b1744a9920b735762a5d66aaa4b95249f8d0029e818ca0",
-      "size": 39153
+      "sha256": "d6ee5efa1b627e2aee05a86572e44f864e29898a41132139d6bb10fa2cf4b38b",
+      "size": 39372
     },
     "pages/wrong.js": {
       "sha256": "87df35b7b96506396d021f57286994031b304402768a7f61a45eaea745e83e34",
@@ -92,8 +92,8 @@
       "size": 3581
     },
     "styles/tokens.css": {
-      "sha256": "6387474277de06929183bb557df013e4ebe26f6bae25e7e7db9f15bbf60f5b85",
-      "size": 31282
+      "sha256": "f8fa62d80876b741ebc4b157002c8323527f8c124b83b79044761a106b88f4df",
+      "size": 31661
     },
     "data/sync/vol/chinese-1-1.js": {
       "sha256": "7974ddca58ed58dd0a48b42c5b91235ded49ebfd490c3db68fa46cc057293a93",
