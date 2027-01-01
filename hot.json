@@ -1,10 +1,10 @@
 {
-  "version": "4.0.10",
-  "publishedAt": "2027-01-01T04:23:19.685Z",
-  "note": "开放题库增量：数学应用题 60（GSM8K_zh/MIT）+ 英语阅读理解 12（Quest/CC BY 4.0，含短文与开放题）",
+  "version": "4.0.11",
+  "publishedAt": "2027-01-01T05:01:35.506Z",
+  "note": "语文题库增量：阅读理解 56（原创 28 + 公版小古文 28）+ 习作 12（原创，含要求/评分标准/范文）",
   "files": {
     "version.js": {
-      "sha256": "15bbee20943c7657ba3573b05173d8f7ec50dd5d69e18ee12f256259027e049c",
+      "sha256": "8484fb07b096b489b244b794523fcddc0bfe875f40953e0b041349ce9c67899d",
       "size": 56
     },
     "data/curriculum/meta.js": {
@@ -24,16 +24,16 @@
       "size": 1301779
     },
     "extra.js": {
-      "sha256": "95c0b170a279b6ad6fd36d84299495a0f01ecc2423095c60e4c0a68c2b0f837f",
-      "size": 12903
+      "sha256": "450361dc60f4b16e80f44cbea238ae0cbaf718c65142b20c1d8b2fc0e0ec19ad",
+      "size": 13065
     },
     "data/extra/packs.js": {
-      "sha256": "2911a6c2502033889fc39ff065c7d57251f6f324070a52d4158ea81602eb5d8a",
-      "size": 151925
+      "sha256": "238fbf13b742eb6455fe60a39b65ecc8633ae30f54c91f1252159f86ab210623",
+      "size": 281581
     },
     "core.js": {
-      "sha256": "5f26c298a5371551a01340b66433a1a83e5e95ba4bbcfb010e21ddfe2fda256e",
-      "size": 69388
+      "sha256": "e1a3b42ac21e27c58ae0d856e1fc12dd4b01f855d8bb0fc21011f768892405b2",
+      "size": 69389
     },
     "load.js": {
       "sha256": "5b85891200afa53113e61adb86914c94f353a0e639c20f8249811515d24c8b95",
@@ -56,8 +56,8 @@
       "size": 5951
     },
     "pages/practice.js": {
-      "sha256": "d6ee5efa1b627e2aee05a86572e44f864e29898a41132139d6bb10fa2cf4b38b",
-      "size": 39372
+      "sha256": "16c7889208bdc611a05224e44f7832e85f6734cb1814aa8f0878a9d6d36ab868",
+      "size": 40125
     },
     "pages/wrong.js": {
       "sha256": "87df35b7b96506396d021f57286994031b304402768a7f61a45eaea745e83e34",
@@ -92,8 +92,8 @@
       "size": 3581
     },
     "styles/tokens.css": {
-      "sha256": "f8fa62d80876b741ebc4b157002c8323527f8c124b83b79044761a106b88f4df",
-      "size": 31661
+      "sha256": "0a046ab6d9f6f82045c48b48c3272126ea173ad418165fd052a9182b22ceec7f",
+      "size": 32417
     },
     "data/sync/vol/chinese-1-1.js": {
       "sha256": "7974ddca58ed58dd0a48b42c5b91235ded49ebfd490c3db68fa46cc057293a93",
